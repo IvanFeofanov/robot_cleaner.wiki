@@ -2,6 +2,9 @@
 
 [![Gittip](http://img.shields.io/gittip/OpenCV.png)](https://www.gittip.com/OpenCV/)
 
+This code
+`int main()`
+
 #### Resources
 
 * Homepage: <http://opencv.org>
